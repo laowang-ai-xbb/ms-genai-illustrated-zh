@@ -1,0 +1,39 @@
+# 微软教你玩转生成式 AI（Generative AI for Beginners 图解版）
+
+> 微软《Generative AI for Beginners》官方中文原文的零基础图解教程。22 课重组为 14 节课，52 张术语白话卡，67 道自测题，单文件 HTML，双端适配，离线可用。
+
+- **在线阅读**: https://laowang-ai-xbb.github.io/ms-genai-illustrated-zh/
+- **原作**: https://github.com/microsoft/generative-ai-for-beginners
+- **中文原文**: https://github.com/microsoft/generative-ai-for-beginners/tree/main/translations/zh-CN
+- **作者**: 老王AI瞎bb (https://github.com/laowang-ai-xbb)
+- **协议**: MIT（原课程版权归 Microsoft）
+- **语言**: 简体中文
+- **难度**: 零基础，不要求编程经验
+
+## 课程结构
+
+### 起步 · 看懂概念
+- c0 先说人话：这门课学完你能干什么
+- c1 生成式 AI 和大模型是怎么「说话」的
+- c2 模型这么多，怎么选才不花冤枉钱
+- c3 AI 会一本正经地胡说：负责任地使用
+
+### 提示 · 核心技能
+- c4 会说话是门技术活：提示工程基础
+- c5 教 AI 分步思考、自己检查：高级提示
+- c6 几行代码做个文本生成应用
+
+### 动手 · 各类应用
+- c7 做个会聊天的 AI 应用
+- c8 让搜索懂意思：语义搜索与嵌入
+- c9 写句话就能画图：图像生成应用
+- c10 让 AI 先翻资料再回答：RAG
+- c11 让 AI 按格式填空去办事：函数调用
+- c12 不写代码也能做 AI 应用：低代码
+
+### 收尾 · 落地与进阶
+- c13 把 22 课拼成一张图：安全、运营与进阶
+
+## 核心概念
+
+Generative AI（生成式 AI）, LLM, Tokenizer（分词器）, token（词元）, completion（补全）, temperature（温度）, Transformer, Foundation Model（基础模型）, prompt engineering（提示工程）, few-shot（少样本）, chain of thought（思维链）, self-refine（自我精炼）, embedding（嵌入）, semantic search（语义搜索）, cosine similarity（余弦相似度）, vector database（向量数据库）, diffusion（扩散模型）, meta prompt（元提示）, RAG（检索增强生成）, chunking（切块）, hybrid search（混合搜索）, function calling（函数调用）, structured output（结构化输出）, low-code（低代码）, AI Builder, MCP, UX（用户体验）, explainability（可解释性）, data poisoning（数据投毒）, prompt injection（提示注入）, LLMOps, groundedness（依据充分性）, golden test set（黄金测试集）, AI Agent（智能体）, human-in-the-loop（人在回路）, fine-tuning（微调）, open source model（开源模型）, SLM（小语言模型）, red teaming（红队测试）
