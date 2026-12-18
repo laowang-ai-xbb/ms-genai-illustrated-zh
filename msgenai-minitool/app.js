@@ -517,7 +517,7 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
     var html='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+(H+88)+'">'+
       '<rect width="100%" height="100%" fill="'+(bg.trim()||'#fff')+'"/>'+
       '<foreignObject x="0" y="'+(H+18)+'" width="'+W+'" height="60">'+
-      '<div xmlns="http://www.w3.org/1999/xhtml" style="font:700 20px/1.5 -apple-system,system-ui,sans-serif;color:#475467;text-align:center;padding:0 30px">'+capText+'</div>'+
+      '<div xmlns="http://www.w3.org/1999/xhtml" style="font:700 20px/1.5 -apple-system,system-ui,sans-serif;color:#5B697F;text-align:center;padding:0 30px">'+capText+'</div>'+
       '</foreignObject><g>'+svgStr.replace(/<svg[^>]*>|<\/svg>/g,'')+'</g></svg>';
     return {svg:html,w:W,h:H+88}
   }
@@ -533,10 +533,10 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
       var ctx=cv.getContext('2d');
       ctx.fillStyle='#ffffff';ctx.fillRect(0,0,cv.width,cv.height);
       var grad=ctx.createLinearGradient(0,0,cv.width,90);
-      grad.addColorStop(0,'#2F6FED');grad.addColorStop(.5,'#E5484D');grad.addColorStop(1,'#0EA5A4');
+      grad.addColorStop(0,'#0F6CBD');grad.addColorStop(.5,'#D9466A');grad.addColorStop(1,'#7A5AF8');
       ctx.fillStyle=grad;ctx.fillRect(0,0,cv.width,6);
       ctx.drawImage(img,pad,pad+20,info.w,info.h);
-      ctx.fillStyle='#101828';ctx.font='800 26px -apple-system,system-ui,sans-serif';
+      ctx.fillStyle='#0B1420';ctx.font='800 26px -apple-system,system-ui,sans-serif';
       ctx.textAlign='center';
       ctx.fillText('微软教你玩转生成式 AI',cv.width/2,info.h+pad+20+46);
       ctx.fillStyle='#80868b';ctx.font='600 20px -apple-system,system-ui,sans-serif';
@@ -687,8 +687,8 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
     m.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:1000;display:flex;align-items:center;justify-content:center;padding:24px';
     var box=document.createElement('div');
     box.style.cssText='background:#fff;border-radius:16px;max-width:340px;width:100%;padding:18px;box-shadow:0 12px 40px rgba(0,0,0,.25)';
-    box.innerHTML='<p style="margin:0 0 10px;font-weight:800;font-size:.85rem;color:#101828">无法自动复制，请长按全选下面的文字</p>'+
-      '<textarea readonly style="width:100%;height:110px;font-size:.8rem;line-height:1.6;padding:10px;border:1px solid #D6E0EE;border-radius:10px;color:#101828"></textarea>'+
+    box.innerHTML='<p style="margin:0 0 10px;font-weight:800;font-size:.85rem;color:#0B1420">无法自动复制，请长按全选下面的文字</p>'+
+      '<textarea readonly style="width:100%;height:110px;font-size:.8rem;line-height:1.6;padding:10px;border:1px solid #D8E6F2;border-radius:10px;color:#0B1420"></textarea>'+
       '<button type="button" style="margin-top:12px;width:100%;border:none;background:#1a73e8;color:#fff;font-weight:800;font-size:.8rem;padding:10px;border-radius:999px">关闭</button>';
     m.appendChild(box);document.body.appendChild(m);
     var ta2=box.querySelector('textarea');ta2.value=t;
@@ -766,35 +766,35 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
     for(var x=60;x<W;x+=60){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}
     for(var y=60;y<H;y+=60){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
     /* 顶部微软科技蓝条 */
-    var cols=['#2F6FED','#E5484D','#0EA5A4','#22A06B'];
+    var cols=['#0F6CBD','#D9466A','#7A5AF8','#0CA5A0'];
     var seg=W/4;
     for(var i=0;i<4;i++){ctx.fillStyle=cols[i];ctx.fillRect(i*seg,0,seg,10)}
     /* 边框 */
-    ctx.strokeStyle='#D6E0EE';ctx.lineWidth=2;ctx.strokeRect(28,28,W-56,H-56);
+    ctx.strokeStyle='#D8E6F2';ctx.lineWidth=2;ctx.strokeRect(28,28,W-56,H-56);
     /* 认证字样 */
     ctx.textAlign='center';
-    ctx.fillStyle='#475467';ctx.font='700 26px -apple-system,system-ui,sans-serif';
+    ctx.fillStyle='#5B697F';ctx.font='700 26px -apple-system,system-ui,sans-serif';
     ctx.fillText('C E R T I F I C A T E',W/2,150);
     /* 项目名（品牌蓝渐变） */
-    ctx.fillStyle='#101828';ctx.font='800 44px -apple-system,system-ui,sans-serif';
+    ctx.fillStyle='#0B1420';ctx.font='800 44px -apple-system,system-ui,sans-serif';
     ctx.fillText('微软生成式 AI',W/2,235);
     var pg=ctx.createLinearGradient(160,0,W-160,0);
-    pg.addColorStop(0,'#1B4FBF');pg.addColorStop(.5,'#2F6FED');pg.addColorStop(1,'#0EA5A4');
+    pg.addColorStop(0,'#084A8C');pg.addColorStop(.5,'#0F6CBD');pg.addColorStop(1,'#7A5AF8');
     ctx.fillStyle=pg;ctx.font='800 56px -apple-system,system-ui,sans-serif';
     ctx.fillText('学生成式 AI',W/2,305);
     /* 装饰分隔线 */
     var lg=ctx.createLinearGradient(140,0,W-140,0);
-    lg.addColorStop(0,'rgba(66,133,244,0)');lg.addColorStop(.5,'#2F6FED');lg.addColorStop(1,'rgba(66,133,244,0)');
+    lg.addColorStop(0,'rgba(66,133,244,0)');lg.addColorStop(.5,'#0F6CBD');lg.addColorStop(1,'rgba(66,133,244,0)');
     ctx.fillStyle=lg;ctx.fillRect(140,345,W-280,3);
     /* 主标题 */
-    ctx.fillStyle='#101828';ctx.font='800 72px -apple-system,system-ui,sans-serif';
+    ctx.fillStyle='#0B1420';ctx.font='800 72px -apple-system,system-ui,sans-serif';
     ctx.fillText('我学会造了',W/2,470);
-    ctx.fillStyle='#2F6FED';ctx.font='800 88px -apple-system,system-ui,sans-serif';
+    ctx.fillStyle='#0F6CBD';ctx.font='800 88px -apple-system,system-ui,sans-serif';
     ctx.fillText('生成式 AI',W/2,580);
     /* 分数圆环（结课卡画绿色对勾章） */
     var cx=W/2,cy=790,R=110;
     if(K==='finish'){
-      ctx.fillStyle='#22A06B';ctx.beginPath();ctx.arc(cx,cy,R,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#0CA5A0';ctx.beginPath();ctx.arc(cx,cy,R,0,Math.PI*2);ctx.fill();
       ctx.strokeStyle='#fff';ctx.lineWidth=16;ctx.lineCap='round';ctx.lineJoin='round';
       ctx.beginPath();ctx.moveTo(cx-42,cy+8);ctx.lineTo(cx-10,cy+40);ctx.lineTo(cx+46,cy-32);ctx.stroke();
     }else{
@@ -802,18 +802,18 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
       ctx.beginPath();ctx.arc(cx,cy,R,0,Math.PI*2);ctx.stroke();
       var pct=right/total;
       var ring=ctx.createLinearGradient(cx-R,cy-R,cx+R,cy+R);
-      if(K==='gold'){ring.addColorStop(0,'#0EA5A4');ring.addColorStop(1,'#E5484D')}
-      else{ring.addColorStop(0,'#2F6FED');ring.addColorStop(1,'#22A06B')}
+      if(K==='gold'){ring.addColorStop(0,'#7A5AF8');ring.addColorStop(1,'#D9466A')}
+      else{ring.addColorStop(0,'#0F6CBD');ring.addColorStop(1,'#0CA5A0')}
       ctx.strokeStyle=ring;ctx.lineCap='round';
       ctx.beginPath();ctx.arc(cx,cy,R,-Math.PI/2,-Math.PI/2+Math.PI*2*pct);ctx.stroke();
-      ctx.fillStyle='#101828';ctx.font='800 64px -apple-system,system-ui,sans-serif';
+      ctx.fillStyle='#0B1420';ctx.font='800 64px -apple-system,system-ui,sans-serif';
       ctx.fillText(right+'/'+total,cx,cy+10);
       ctx.fillStyle='#80868b';ctx.font='600 22px -apple-system,system-ui,sans-serif';
       ctx.fillText('全书自测成绩',cx,cy+52);
     }
     /* 段位 */
     var g=K==='finish'?{name:'结课认证',sub:'Course Completed'}:gradeOf(right);
-    ctx.fillStyle='#101828';ctx.font='800 46px -apple-system,system-ui,sans-serif';
+    ctx.fillStyle='#0B1420';ctx.font='800 46px -apple-system,system-ui,sans-serif';
     ctx.fillText(g.name,W/2,985);
     ctx.fillStyle='#80868b';ctx.font='600 24px -apple-system,system-ui,sans-serif';
     ctx.fillText(g.sub,W/2,1024);
@@ -831,7 +831,7 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
     /* 日期 */
     var d=new Date();
     var ds=d.getFullYear()+' 年 '+(d.getMonth()+1)+' 月 '+d.getDate()+' 日';
-    ctx.fillStyle='#475467';ctx.font='600 24px -apple-system,system-ui,sans-serif';
+    ctx.fillStyle='#5B697F';ctx.font='600 24px -apple-system,system-ui,sans-serif';
     ctx.fillText(ds,W/2,1128);
     /* 底部品牌署名条 */
     ctx.fillStyle='#f8f9fa';
@@ -844,10 +844,10 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
     }
     ctx.fillStyle='#ea4335';ctx.font='800 20px -apple-system,system-ui,sans-serif';
     ctx.fillText('◆',100,1186);
-    ctx.fillStyle='#2F6FED';ctx.fillText('◆',128,1186);
-    ctx.fillStyle='#0EA5A4';ctx.fillText('◆',156,1186);
-    ctx.fillStyle='#22A06B';ctx.fillText('◆',184,1186);
-    ctx.fillStyle='#101828';ctx.font='700 24px -apple-system,system-ui,sans-serif';
+    ctx.fillStyle='#0F6CBD';ctx.fillText('◆',128,1186);
+    ctx.fillStyle='#7A5AF8';ctx.fillText('◆',156,1186);
+    ctx.fillStyle='#0CA5A0';ctx.fillText('◆',184,1186);
+    ctx.fillStyle='#0B1420';ctx.font='700 24px -apple-system,system-ui,sans-serif';
     ctx.fillText('小红书 @老王AI瞎bb · GitHub @laowang-ai-xbb',W/2+25,1180);
     ctx.fillStyle='#80868b';ctx.font='600 19px -apple-system,system-ui,sans-serif';
     ctx.fillText('微软生成式 AI 中文图解版 · 已在 GitHub 开源',W/2+25,1208);
@@ -1221,14 +1221,14 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
 })();
 
 
-/* ===== 互动模拟器 ×3（判定规则全部来自原文）===== */
+/* ===== 互动模拟器 ×3（判定规则全部来自课程）===== */
 (function(){
   'use strict';
   function $(s){return document.querySelector(s)}
   function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
   function buzz(k){if(window.__buzz)window.__buzz(k)}
 
-  /* --- 模拟器 1：模型 vs 代码（原文 §1：确定的归代码，模糊的归模型）--- */
+  /* --- 模拟器 1：模型 vs 代码（课程 §1：确定的归代码，模糊的归模型）--- */
   var S1=[
     {t:'算一笔订单的总金额', ok:'code', why:'金额必须分毫不差，代码算 100 万次都一样'},
     {t:'理解用户想干什么', ok:'model', why:'人类意图是模糊的，正是模型擅长的'},
@@ -1291,7 +1291,7 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
         var target=which==='code'?bc:bm;
         target.classList.add(ok?'right':'wrong');
         var note=$('#sim1Note');
-        if(note)note.innerHTML=(ok?'✅ ':'❌ ')+it.t+'：'+it.why+(ok?'':'<br>原文原则：确定的事交给代码，模糊的事交给模型。');
+        if(note)note.innerHTML=(ok?'✅ ':'❌ ')+it.t+'：'+it.why+(ok?'':'<br>课程原则：确定的事交给代码，模糊的事交给模型。');
         buzz(ok?'light':'medium');
       }
       bc.addEventListener('click',function(){answer('code')});
@@ -1301,7 +1301,7 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
     })
   }
 
-  /* --- 模拟器 2：扇出并行（原文 §5：独立步骤并行跑）--- */
+  /* --- 模拟器 2：扇出并行（课程 §5：独立步骤并行跑）--- */
   function initS2(){
     var seq=$('#sim2Seq'),par=$('#sim2Par');
     if(!seq)return;
@@ -1323,7 +1323,7 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
     par.addEventListener('click',function(){runParallel();buzz('light')});
   }
 
-  /* --- 模拟器 3：循环预算（原文 §6：预算/上限/可衡量目标）--- */
+  /* --- 模拟器 3：循环预算（课程 §6：预算/上限/可衡量目标）--- */
   function initS3(){
     var go=$('#sim3Go'),brake=$('#sim3Brake');
     if(!go)return;
@@ -1353,7 +1353,7 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
       braked=true;if(tm)clearTimeout(tm);paint();
       var b=$('#sim3Brake');if(b)b.disabled=true;
       var note=$('#sim3Note');
-      if(note)note.innerHTML='🛑 已停：成本上限 ¥20 触发，第 '+(Math.ceil(20/3.5))+' 轮刹车。原文：每个循环都要有预算、最大迭代次数和可客观检查的成功条件。';
+      if(note)note.innerHTML='🛑 已停：成本上限 ¥20 触发，第 '+(Math.ceil(20/3.5))+' 轮刹车。课程：每个循环都要有预算、最大迭代次数和可客观检查的成功条件。';
       buzz('light')
     });
     brake.disabled=true;
@@ -1367,7 +1367,7 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
 /* ===== 术语链接交互：点击 → 泡泡显示术语卡解释 ===== */
 (function(){
   'use strict';
-  var TERMS={"生成式 AI":{"en":"Generative AI","df":"能生成文本、图像等内容的人工智能。"},"大语言模型":{"en":"LLM","df":"处理和生成文字的大模型，如 GPT。"},"Transformer":{"en":"Transformer","df":"用注意力机制处理语言的主流架构。"},"词元":{"en":"Token","df":"模型处理文字的最小单位。"},"分词器":{"en":"Tokenizer","df":"把文字切成 token 的工具。"},"提示":{"en":"Prompt","df":"你输入给 AI 的任务指令。"},"补全":{"en":"Completion","df":"模型针对提示生成的内容。"},"温度":{"en":"Temperature","df":"控制生成随机性的参数，0 稳定 1 多样。"},"上下文窗口":{"en":"Context Window","df":"模型一次能处理的文字量上限。"},"提示工程":{"en":"Prompt Engineering","df":"设计优化提示以获得更好输出的技术。"},"零样本":{"en":"Zero-shot","df":"不给示例、直接下指令。"},"少样本":{"en":"Few-shot","df":"在提示里给几个示例让模型照着学。"},"思维链":{"en":"Chain of Thought","df":"让模型写出推理步骤再给答案的技巧。"},"自我精炼":{"en":"Self-refine","df":"让模型先回答、再评议、再改进。"},"涌现特性":{"en":"Emergent","df":"模型规模上来后才出现的能力。"},"幻觉":{"en":"Hallucination","df":"生成看似真实实则虚假内容的现象。"},"虚构":{"en":"Fabrication","df":"原文建议替代\"幻觉\"的说法，更符合负责任 AI。"},"负责任 AI":{"en":"Responsible AI","df":"公平、可靠、透明、可信的 AI 实践。"},"内容安全":{"en":"Content Safety","df":"检测过滤有害内容的机制。"},"基础模型":{"en":"Foundation Model","df":"海量数据训练、可作其他模型基础的大模型。"},"多模态":{"en":"Multimodal","df":"能处理文字外图像/音频/视频输入的模型。"},"专有模型":{"en":"Proprietary Model","df":"厂商托管、不开放权重的模型。"},"开放权重":{"en":"Open Weights","df":"可下载检查、可自部署的模型。"},"嵌入":{"en":"Embedding","df":"把文本表示成能反映语义的数字向量。"},"语义搜索":{"en":"Semantic Search","df":"按意思而非字面关键词搜索。"},"余弦相似度":{"en":"Cosine Similarity","df":"衡量两个向量方向接近程度的算法。"},"向量数据库":{"en":"Vector Database","df":"专门存向量、快速找相似内容的数据库。"},"扩散模型":{"en":"Diffusion","df":"通过逐步去噪生成图像的模型。"},"元提示":{"en":"Meta Prompt","df":"前置的、给输出设边界的提示。"},"RAG":{"en":"Retrieval-Augmented Generation","df":"先检索资料再让模型基于资料回答。"},"切块":{"en":"Chunking","df":"把长文档切成便于检索的小段。"},"混合搜索":{"en":"Hybrid Search","df":"关键词搜索与向量搜索结合。"},"函数调用":{"en":"Function Calling","df":"让模型按结构输出、由程序执行外部功能。"},"结构化输出":{"en":"Structured Output","df":"格式统一、便于程序处理的输出。"},"低代码":{"en":"Low-code","df":"以拖拽和少量代码为主的开发方式。"},"AI Builder":{"en":"AI Builder","df":"Power Platform 里的低代码 AI 模型工具。"},"MCP":{"en":"Model Context Protocol","df":"连接 AI 与外部工具的标准协议。"},"用户体验":{"en":"UX","df":"产品好不好用、顺不顺手的体验设计。"},"可解释性":{"en":"Explainability","df":"让用户理解 AI 为何这样输出。"},"数据投毒":{"en":"Data Poisoning","df":"往训练数据里掺脏数据破坏模型。"},"提示注入":{"en":"Prompt Injection","df":"用恶意提示诱导 AI 越过规则。"},"LLMOps":{"en":"LLMOps","df":"大模型应用的持续运营与评估方法。"},"依据充分性":{"en":"Groundedness","df":"回答是否有可靠依据支撑。"},"黄金测试集":{"en":"Golden Test Set","df":"一组代表性提示及预期行为，用来反复评估。"},"智能体":{"en":"AI Agent","df":"原文定义：LLM + 状态 + 工具。"},"人在环路":{"en":"Human-in-the-loop","df":"关键决策由人审批把关。"},"微调":{"en":"Fine-tuning","df":"用额外数据重新训练模型本身。"},"开源模型":{"en":"Open Source Model","df":"可公开检查权重与代码的模型。"},"小型语言模型":{"en":"SLM","df":"小而快、能在本地跑的语言模型。"},"红队测试":{"en":"Red Teaming","df":"主动攻击系统以发现漏洞的安全测试。"},"近因效应":{"en":"Recency Bias","df":"模型更看重提示中靠后的内容。"},"系统消息":{"en":"System Message","df":"给 AI 设定角色、边界和输出格式的指令。"}};
+  var TERMS={"生成式 AI":{"en":"Generative AI","df":"能生成文本、图像等内容的人工智能。"},"大语言模型":{"en":"LLM","df":"处理和生成文字的大模型，如 GPT。"},"Transformer":{"en":"Transformer","df":"用注意力机制处理语言的主流架构。"},"词元":{"en":"Token","df":"模型处理文字的最小单位。"},"分词器":{"en":"Tokenizer","df":"把文字切成 token 的工具。"},"提示":{"en":"Prompt","df":"你输入给 AI 的任务指令。"},"补全":{"en":"Completion","df":"模型针对提示生成的内容。"},"温度":{"en":"Temperature","df":"控制生成随机性的参数，0 稳定 1 多样。"},"上下文窗口":{"en":"Context Window","df":"模型一次能处理的文字量上限。"},"提示工程":{"en":"Prompt Engineering","df":"设计优化提示以获得更好输出的技术。"},"零样本":{"en":"Zero-shot","df":"不给示例、直接下指令。"},"少样本":{"en":"Few-shot","df":"在提示里给几个示例让模型照着学。"},"思维链":{"en":"Chain of Thought","df":"让模型写出推理步骤再给答案的技巧。"},"自我精炼":{"en":"Self-refine","df":"让模型先回答、再评议、再改进。"},"涌现特性":{"en":"Emergent","df":"模型规模上来后才出现的能力。"},"幻觉":{"en":"Hallucination","df":"生成看似真实实则虚假内容的现象。"},"虚构":{"en":"Fabrication","df":"课程建议替代\"幻觉\"的说法，更符合负责任 AI。"},"负责任 AI":{"en":"Responsible AI","df":"公平、可靠、透明、可信的 AI 实践。"},"内容安全":{"en":"Content Safety","df":"检测过滤有害内容的机制。"},"基础模型":{"en":"Foundation Model","df":"海量数据训练、可作其他模型基础的大模型。"},"多模态":{"en":"Multimodal","df":"能处理文字外图像/音频/视频输入的模型。"},"专有模型":{"en":"Proprietary Model","df":"厂商托管、不开放权重的模型。"},"开放权重":{"en":"Open Weights","df":"可下载检查、可自部署的模型。"},"嵌入":{"en":"Embedding","df":"把文本表示成能反映语义的数字向量。"},"语义搜索":{"en":"Semantic Search","df":"按意思而非字面关键词搜索。"},"余弦相似度":{"en":"Cosine Similarity","df":"衡量两个向量方向接近程度的算法。"},"向量数据库":{"en":"Vector Database","df":"专门存向量、快速找相似内容的数据库。"},"扩散模型":{"en":"Diffusion","df":"通过逐步去噪生成图像的模型。"},"元提示":{"en":"Meta Prompt","df":"前置的、给输出设边界的提示。"},"RAG":{"en":"Retrieval-Augmented Generation","df":"先检索资料再让模型基于资料回答。"},"切块":{"en":"Chunking","df":"把长文档切成便于检索的小段。"},"混合搜索":{"en":"Hybrid Search","df":"关键词搜索与向量搜索结合。"},"函数调用":{"en":"Function Calling","df":"让模型按结构输出、由程序执行外部功能。"},"结构化输出":{"en":"Structured Output","df":"格式统一、便于程序处理的输出。"},"低代码":{"en":"Low-code","df":"以拖拽和少量代码为主的开发方式。"},"AI Builder":{"en":"AI Builder","df":"Power Platform 里的低代码 AI 模型工具。"},"MCP":{"en":"Model Context Protocol","df":"连接 AI 与外部工具的标准协议。"},"用户体验":{"en":"UX","df":"产品好不好用、顺不顺手的体验设计。"},"可解释性":{"en":"Explainability","df":"让用户理解 AI 为何这样输出。"},"数据投毒":{"en":"Data Poisoning","df":"往训练数据里掺脏数据破坏模型。"},"提示注入":{"en":"Prompt Injection","df":"用恶意提示诱导 AI 越过规则。"},"LLMOps":{"en":"LLMOps","df":"大模型应用的持续运营与评估方法。"},"依据充分性":{"en":"Groundedness","df":"回答是否有可靠依据支撑。"},"黄金测试集":{"en":"Golden Test Set","df":"一组代表性提示及预期行为，用来反复评估。"},"智能体":{"en":"AI Agent","df":"课程定义：LLM + 状态 + 工具。"},"人在环路":{"en":"Human-in-the-loop","df":"关键决策由人审批把关。"},"微调":{"en":"Fine-tuning","df":"用额外数据重新训练模型本身。"},"开源模型":{"en":"Open Source Model","df":"可公开检查权重与代码的模型。"},"小型语言模型":{"en":"SLM","df":"小而快、能在本地跑的语言模型。"},"红队测试":{"en":"Red Teaming","df":"主动攻击系统以发现漏洞的安全测试。"},"近因效应":{"en":"Recency Bias","df":"模型更看重提示中靠后的内容。"},"系统消息":{"en":"System Message","df":"给 AI 设定角色、边界和输出格式的指令。"}};
   var pop=null, cur=null;
   function ensurePop(){
     if(pop)return pop;
@@ -1415,7 +1415,7 @@ var NOTE_COVER_IMG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAA
 })();
 
 
-var QUIZ_BANK={"board1":{"chapters":[0,1,2,3,4],"items":[{"q":"微软这门生成式 AI 入门课贯穿全课的场景是什么？","o":["造一台机器人","一家虚构的教育初创企业","一个游戏工作室","一家医院"],"a":1,"e":"✓ 原文用一家虚构的教育初创企业贯穿全课，用真实问题带出每项技术。","s":"01-introduction-to-genai"},{"q":"根据原文，下面关于大语言模型的说法正确的是？","o":["输出完全确定，每次都一样","不需要提示就能主动工作","会虚构错误内容且表现得很自信","它理解文字的真实含义"],"a":2,"e":"✓ 原文强调它会虚构错误引用却\"自信地\"呈现，且结果不确定，需要人工把关。","s":"01-introduction-to-genai"},{"q":"按原文的提升效果四级阶梯，最应该先尝试的是哪一步？","o":["提示工程（零/单/少样本）","从头训练模型","直接买最贵模型","放弃使用 AI"],"a":0,"e":"✓ 原文建议从便宜的提示工程开始，再逐级考虑 RAG、微调、从头训练。","s":"02-exploring-and-comparing-different-llms"},{"q":"按原文，面对模型给出的一个自信而详尽的「事实」，应该怎么办？","o":["直接采信","因为它详尽就当真","停用所有 AI","放到四层设防和缓解循环里核实"],"a":3,"e":"✓ 原文强调 AI 会有幻觉，要靠模型、过滤、提示、界面多层设防并持续评估。","s":"03-using-generative-ai-responsibly"},{"q":"原文提到的「给模型留退路」是什么意思？","o":["让它永远不回答问题","允许它在不确定时说明不知道","把提示写得很长","只用一个词提问"],"a":1,"e":"✓ 好的提示应给模型表达「不确定」的空间，减少硬编造。","s":"04-prompt-engineering-fundamentals"},{"q":"按原文，生成式 AI 最突出的特点是什么？","o":["用自然语言提示就能生成内容，实现普及化","只能做分类判断","必须会写 SQL","只能处理数字"],"a":0,"e":"原文：任何人只需一个文本提示、一句自然语言的句子，就能使用它，不必学习 Java 或 SQL。","s":"01-introduction-to-genai"},{"q":"原文梳理的 AI 发展脉络，正确顺序是？","o":["LLM→Transformer→机器学习","Transformer→机器学习→LLM","神经网络→LLM→机器学习","机器学习→神经网络→Transformer→LLM"],"a":3,"e":"原文脉络：60年代对话机器人→90年代机器学习→神经网络/RNN→Transformer→当今 LLM。","s":"01-introduction-to-genai"},{"q":"原文里 GPT 的「T」指什么？","o":["Turbo（加速）","Transformer（转换器架构）","Text（文本）","Tool（工具）"],"a":1,"e":"GPT 即 Generative Pre-trained Transformer，T 指 Transformer。","s":"01-introduction-to-genai"},{"q":"按原文，提升模型效果的四种办法由易到难排序正确的是？","o":["提示工程→RAG→微调→从头训练","从头训练→微调→RAG→提示工程","微调→提示工程→从头训练→RAG","RAG→从头训练→提示工程→微调"],"a":0,"e":"原文四级阶梯：结合上下文的提示工程→RAG→微调→从头训练。","s":"02-exploring-and-comparing-different-llms"},{"q":"原文用「内容创作者」和「审核者」比喻哪两类模型架构？","o":["仅解码器和仅编码器","开源和专有","大模型和小模型","CNN 和 RNN"],"a":3,"e":"原文：仅解码器（GPT/Llama）像内容创作者，仅编码器（BERT）像审核者。","s":"02-exploring-and-comparing-different-llms"},{"q":"微软负责任 AI 的六项原则不包括下面哪项？","o":["公平性","速度最大化","透明性","问责制"],"a":1,"e":"原文六原则：公平、包容、可靠性与安全、隐私与安全、透明、问责；不含\"速度最大化\"。","s":"03-using-generative-ai-responsibly"},{"q":"原文建议用哪个词替代「幻觉」，更符合负责任 AI 的语境？","o":["Magic（魔法）","Creativity（创造）","Fabrication（虚构）","Error（错误）"],"a":2,"e":"原文建议用 fabrication（虚构）代替 hallucination，更符合负责任 AI。","s":"04-prompt-engineering-fundamentals"},{"q":"少样本（few-shot）提示指的是什么？","o":["完全不给示例","只给一个问题","把提示写成论文","在提示里给几个示例让模型照着学"],"a":3,"e":"原文：few-shot 是在提示中提供若干输入→输出示例。","s":"04-prompt-engineering-fundamentals"},{"q":"原文的苹果题（5−3−2+1）主要想说明哪种技巧？","o":["数据投毒","思维链 Chain of Thought","模型微调","向量数据库"],"a":1,"e":"原文：直接问错答 5，展示计算步骤后答对 1，说明思维链的作用。","s":"05-advanced-prompts"},{"q":"按原文， temperature 的默认取值大约是多少？","o":["0","1","0.7","10"],"a":2,"e":"原文：温度介于 0–1，0 最确定、1 最多样，默认 0.7。","s":"05-advanced-prompts"},{"q":"原文的「自我精炼 self-refine」是哪三步？","o":["回答→评议→改进","提问→搜索→回答","分词→编码→解码","切块→嵌入→入库"],"a":0,"e":"原文：自我精炼是先给初始回答，再评议，然后要求改进。","s":"05-advanced-prompts"},{"q":"按原文，2026 年的重要变化中，哪类模型不支持 temperature 参数？","o":["所有模型","GPT-5 / o 系列等推理模型","开源模型","图像模型"],"a":1,"e":"原文：GPT-5 系列/o 系列等推理模型不支持 temperature/top_p。","s":"06-text-generation-apps"}]},"board2":{"chapters":[5,6,7,8,9],"items":[{"q":"原文的苹果题（5−3−2+1）说明思维链的什么作用？","o":["让回答更长","改变模型参数","展示推理步骤能显著提升正确率","让模型变快"],"a":2,"e":"✓ 直接问会算错，展示计算过程后答对，说明分步推理能提高准确率。","s":"05-advanced-prompts"},{"q":"原文的食谱生成器里，「多提示词链」指的是什么？","o":["把上一步输出当作下一步的输入","同时调用很多模型","把提示写得特别长","一次生成很多张图"],"a":0,"e":"✓ 多提示词链就是把第一个提示的结果传给第二个，完成连续任务。","s":"06-text-generation-apps"},{"q":"按原文，让聊天应用更懂某个专业领域，可以采用什么办法？","o":["只把字调大","换个好看的界面","减少用户数量","DSL 领域模型或微调"],"a":3,"e":"✓ 原文给出 DSL 和微调两种定制手段，医疗案例就用专门数据微调。","s":"07-building-chat-applications"},{"q":"OpenAI 嵌入 API 对一句话返回的向量大约有多少个数字（按原文）？","o":["10 个","1536 个","3 个","100 万个"],"a":1,"e":"✓ 原文明确写对一个句子返回 1536 个数字组成的向量。","s":"08-building-search-applications"},{"q":"按原文，新的 gpt-image 模型返回图像的方式有什么要注意？","o":["直接给一个图片网址","必须自己训练模型","返回 base64，需要自己解码保存","只能生成黑白图"],"a":2,"e":"✓ 原文特别提醒 gpt-image 返回 b64_json 而非 URL，要解码成字节保存。","s":"09-building-image-applications"},{"q":"原文说的「多提示词链」是什么？","o":["同时运行很多模型","把提示写很长","把上一步输出作为下一步输入","生成很多图片"],"a":2,"e":"原文：把第一个提示的结果作为上下文传给第二个提示。","s":"06-text-generation-apps"},{"q":"按原文，微软的系统消息框架包含哪四方面？","o":["对象与局限、输出格式、示例、行为护栏","价格、速度、颜色、字体","输入、输出、错误、日志","文本、图像、音频、视频"],"a":0,"e":"原文系统消息框架四方面：定义对象与能力局限、输出格式、示例、行为护栏。","s":"07-building-chat-applications"},{"q":"语义搜索与关键字搜索的核心区别是？","o":["语义搜索更快","关键字搜索更高级","两者完全一样","语义搜索按意思/意图，关键字搜索按字面"],"a":3,"e":"原文：语义搜索用含义和意图返回结果，关键字搜索按字面匹配。","s":"08-building-search-applications"},{"q":"按原文，OpenAI Embedding API 对一句话返回的向量约含多少个数字？","o":["10","1536","100","100000"],"a":1,"e":"原文：对一句话返回由 1536 个数字组成的向量。","s":"08-building-search-applications"},{"q":"原文里构建嵌入索引时，字幕被切成多长的片段？","o":["3 分钟","30 秒","1 小时","10 页"],"a":0,"e":"原文：把内容切成 3 分钟片段，与下一段重叠约 20 个单词。","s":"08-building-search-applications"},{"q":"按原文，gpt-image 模型返回图像的方式是什么？","o":["直接返回图片网址","返回文件路径","返回图片编号","返回 base64（b64_json）需自己解码"],"a":3,"e":"原文特别提醒：gpt-image 返回 b64_json 而非 URL，需解码成字节保存。","s":"09-building-image-applications"},{"q":"按原文，下面哪个已是遗留模型、不再对新部署开放？","o":["gpt-image-2","DALL·E 3","gpt-image-1-mini","Stable Diffusion"],"a":1,"e":"原文：DALL·E 2/3 已是遗留，DALL·E 3 不再对新部署开放。","s":"09-building-image-applications"},{"q":"元提示（meta_prompt）的作用是什么？","o":["让模型更快","替代所有提示","前置到提示里给输出设边界","压缩图片"],"a":2,"e":"原文：元提示前置到用户提示中设定边界，如禁止暴力血腥内容。","s":"09-building-image-applications"},{"q":"Copilot Studio 用来做什么？","o":["构建 AI 代理","做表格","画图","写计算机系统"],"a":0,"e":"原文：Microsoft Copilot Studio 用来构建 AI 代理，支持连接器和 MCP。","s":"10-building-low-code-ai-applications"},{"q":"按原文，函数调用中 LLM 的真实角色是？","o":["自己运行函数","直接查询数据库","控制服务器","按结构生成响应，执行由应用完成"],"a":3,"e":"原文明确：LLM 并不运行函数，只生成结构化响应，执行由应用决定。","s":"11-integrating-with-function-calling"},{"q":"原文的课程推荐机器人示例里，用户说要学 Azure，模型填出的 product 是什么？","o":["student","beginner","Azure","course"],"a":2,"e":"原文示例：模型自动填出 role=student, product=Azure, level=beginner。","s":"11-integrating-with-function-calling"},{"q":"函数调用的两大核心价值是？","o":["一致的响应格式和访问外部数据","更快和更便宜","画图和写诗","加密和压缩"],"a":0,"e":"原文：函数调用价值在于一致响应格式（便于系统集成）和外部数据。","s":"11-integrating-with-function-calling"}]},"board3":{"chapters":[10,11,12,13],"items":[{"q":"按原文，RAG 比微调更受推荐的理由不包括下面哪一项？","o":["完全不需要任何文档","信息更新鲜","减少编造、有据可查","比微调省钱"],"a":0,"e":"✓ RAG 恰恰需要你提供文档作为知识库，\"完全不需要文档\"不在原文理由里。","s":"15-rag-and-vector-databases"},{"q":"按原文，关于函数调用哪个说法是正确的？","o":["模型自己会运行函数","函数调用只能用来算数","函数调用会取消模型的所有限制","模型只负责按格式填表，真正执行靠程序"],"a":3,"e":"✓ 原文明确：LLM 并不运行函数，只生成结构化响应，执行由应用完成。","s":"11-integrating-with-function-calling"},{"q":"按原文，Power Platform 里用来构建 AI 代理的产品是？","o":["Power BI","Copilot Studio","Power Pages","OneNote"],"a":1,"e":"✓ 原文明确 Microsoft Copilot Studio 用来构建 AI 代理，支持连接器和 MCP。","s":"10-building-low-code-ai-applications"},{"q":"按原文，智能体的经典定义是什么？","o":["只是更快的搜索引擎","一个更大的数据库","LLM + 状态 + 工具","一段写死的程序"],"a":2,"e":"✓ 原文明确定义：智能体 = LLM + 状态 state + 工具 tools。","s":"17-ai-agents"},{"q":"按原文，AI 系统最显著的安全威胁是？","o":["屏幕太亮","数据投毒","字体太小","网络太慢"],"a":1,"e":"原文：数据投毒（data poisoning）是最显著的威胁。","s":"13-securing-ai-applications"},{"q":"OWASP LLM 十大漏洞里，原文提到的不包括？","o":["提示注入","供应链漏洞","硬盘容量不足","过度依赖"],"a":2,"e":"原文提到提示注入、供应链漏洞、过度依赖等；\"硬盘容量\"不在其中。","s":"13-securing-ai-applications"},{"q":"LLMOps 的五大指标是？","o":["颜色、字体、大小、位置、价格","速度、内存、CPU、GPU、磁盘","文本、图像、音频、视频、代码","质量、危害、依据充分性、成本、延迟"],"a":3,"e":"原文五指标：质量 quality、危害 harm、依据充分性 groundedness、成本 cost、延迟 latency。","s":"14-the-generative-ai-application-lifecycle"},{"q":"原文里「黄金测试集」指的是什么？","o":["一组金色的图片","少量代表性提示+预期行为，用来反复评估","模型的黄金权重","最贵的服务器"],"a":1,"e":"原文：黄金测试集是少量代表性提示加预期行为，按指标记录通过/失败并重复运行。","s":"14-the-generative-ai-application-lifecycle"},{"q":"按原文，Contoso 案例里那个更快更省的候选版为什么被否定？","o":["因为它更慢","因为界面难看","因为它失去了来源依据（groundedness）","因为用了开源模型"],"a":2,"e":"原文：候选版更快更省钱却失去来源依据，结论是保留基线——快和便宜不能牺牲有据。","s":"14-the-generative-ai-application-lifecycle"},{"q":"按原文，RAG 相比微调的主要优势不包括？","o":["完全不需要知识库","信息更新鲜","减少编造","更经济"],"a":0,"e":"原文 RAG 三优势：更新鲜、可验证减少编造、比微调经济；它恰恰需要知识库。","s":"15-rag-and-vector-databases"},{"q":"按原文，真正符合 OSI 开源定义的模型例子是？","o":["所有的大模型","DALL·E","OLMo（AllenAI）","GPT-4"],"a":2,"e":"原文：真正开源的少数例子之一是 AllenAI 的 OLMo（OLMo-7B）。","s":"16-open-source-models"},{"q":"原文给智能体的经典定义是？","o":["LLM + 状态 + 工具","更快的搜索引擎","更大的数据库","写死的程序"],"a":0,"e":"原文明确：智能体 = LLM + 状态 state + 工具 tools。","s":"17-ai-agents"},{"q":"按原文，什么时候才适合用智能体？","o":["所有任务都用","只是查固定文档时","步骤完全固定时","下一步取决于过程中发现的信息时"],"a":3,"e":"原文：当下一步取决于过程中发现的信息时才用；固定步骤用普通代码、只查文档用检索+单次调用。","s":"17-ai-agents"},{"q":"原文提到的智能体安全措施不包括？","o":["Entra ID 身份验证","关闭所有工具不管安全","最小权限","人在环路审批"],"a":1,"e":"原文强调 Entra ID、最小权限、human-in-the-loop 审批，防止提示注入。","s":"17-ai-agents"},{"q":"按原文，微调的三种技术是？","o":["SFT、DPO、RFT","CNN、RNN、Transformer","RDD、SQL、NoSQL","GET、POST、PUT"],"a":0,"e":"原文三技术：监督微调 SFT、直接偏好优化 DPO、强化微调 RFT。","s":"18-fine-tuning"},{"q":"原文建议微调前先做什么？","o":["直接大规模微调","购买更多显卡","放弃微调","先用提示工程/RAG 建基线"],"a":3,"e":"原文：先用提示工程和 RAG 建立基线，利大于弊才做微调。","s":"18-fine-tuning"}]},"board4":{"chapters":[],"items":[{"q":"按原文，生成式 AI 最突出的特点是什么？","o":["用自然语言提示就能生成内容，实现普及化","只能做分类判断","必须会写 SQL","只能处理数字"],"a":0,"e":"原文：任何人只需一个文本提示、一句自然语言的句子，就能使用它，不必学习 Java 或 SQL。","s":"01-introduction-to-genai"},{"q":"原文梳理的 AI 发展脉络，正确顺序是？","o":["LLM→Transformer→机器学习","Transformer→机器学习→LLM","神经网络→LLM→机器学习","机器学习→神经网络→Transformer→LLM"],"a":3,"e":"原文脉络：60年代对话机器人→90年代机器学习→神经网络/RNN→Transformer→当今 LLM。","s":"01-introduction-to-genai"},{"q":"原文里 GPT 的「T」指什么？","o":["Turbo（加速）","Transformer（转换器架构）","Text（文本）","Tool（工具）"],"a":1,"e":"GPT 即 Generative Pre-trained Transformer，T 指 Transformer。","s":"01-introduction-to-genai"},{"q":"按原文，提升模型效果的四种办法由易到难排序正确的是？","o":["提示工程→RAG→微调→从头训练","从头训练→微调→RAG→提示工程","微调→提示工程→从头训练→RAG","RAG→从头训练→提示工程→微调"],"a":0,"e":"原文四级阶梯：结合上下文的提示工程→RAG→微调→从头训练。","s":"02-exploring-and-comparing-different-llms"},{"q":"原文用「内容创作者」和「审核者」比喻哪两类模型架构？","o":["仅解码器和仅编码器","开源和专有","大模型和小模型","CNN 和 RNN"],"a":3,"e":"原文：仅解码器（GPT/Llama）像内容创作者，仅编码器（BERT）像审核者。","s":"02-exploring-and-comparing-different-llms"},{"q":"原文说的「多提示词链」是什么？","o":["同时运行很多模型","把提示写很长","把上一步输出作为下一步输入","生成很多图片"],"a":2,"e":"原文：把第一个提示的结果作为上下文传给第二个提示。","s":"06-text-generation-apps"},{"q":"按原文，微软的系统消息框架包含哪四方面？","o":["对象与局限、输出格式、示例、行为护栏","价格、速度、颜色、字体","输入、输出、错误、日志","文本、图像、音频、视频"],"a":0,"e":"原文系统消息框架四方面：定义对象与能力局限、输出格式、示例、行为护栏。","s":"07-building-chat-applications"},{"q":"语义搜索与关键字搜索的核心区别是？","o":["语义搜索更快","关键字搜索更高级","两者完全一样","语义搜索按意思/意图，关键字搜索按字面"],"a":3,"e":"原文：语义搜索用含义和意图返回结果，关键字搜索按字面匹配。","s":"08-building-search-applications"},{"q":"按原文，OpenAI Embedding API 对一句话返回的向量约含多少个数字？","o":["10","1536","100","100000"],"a":1,"e":"原文：对一句话返回由 1536 个数字组成的向量。","s":"08-building-search-applications"},{"q":"原文里构建嵌入索引时，字幕被切成多长的片段？","o":["3 分钟","30 秒","1 小时","10 页"],"a":0,"e":"原文：把内容切成 3 分钟片段，与下一段重叠约 20 个单词。","s":"08-building-search-applications"},{"q":"按原文，gpt-image 模型返回图像的方式是什么？","o":["直接返回图片网址","返回文件路径","返回图片编号","返回 base64（b64_json）需自己解码"],"a":3,"e":"原文特别提醒：gpt-image 返回 b64_json 而非 URL，需解码成字节保存。","s":"09-building-image-applications"},{"q":"按原文，AI 系统最显著的安全威胁是？","o":["屏幕太亮","数据投毒","字体太小","网络太慢"],"a":1,"e":"原文：数据投毒（data poisoning）是最显著的威胁。","s":"13-securing-ai-applications"},{"q":"OWASP LLM 十大漏洞里，原文提到的不包括？","o":["提示注入","供应链漏洞","硬盘容量不足","过度依赖"],"a":2,"e":"原文提到提示注入、供应链漏洞、过度依赖等；\"硬盘容量\"不在其中。","s":"13-securing-ai-applications"},{"q":"LLMOps 的五大指标是？","o":["颜色、字体、大小、位置、价格","速度、内存、CPU、GPU、磁盘","文本、图像、音频、视频、代码","质量、危害、依据充分性、成本、延迟"],"a":3,"e":"原文五指标：质量 quality、危害 harm、依据充分性 groundedness、成本 cost、延迟 latency。","s":"14-the-generative-ai-application-lifecycle"},{"q":"原文里「黄金测试集」指的是什么？","o":["一组金色的图片","少量代表性提示+预期行为，用来反复评估","模型的黄金权重","最贵的服务器"],"a":1,"e":"原文：黄金测试集是少量代表性提示加预期行为，按指标记录通过/失败并重复运行。","s":"14-the-generative-ai-application-lifecycle"},{"q":"按原文，Contoso 案例里那个更快更省的候选版为什么被否定？","o":["因为它更慢","因为界面难看","因为它失去了来源依据（groundedness）","因为用了开源模型"],"a":2,"e":"原文：候选版更快更省钱却失去来源依据，结论是保留基线——快和便宜不能牺牲有据。","s":"14-the-generative-ai-application-lifecycle"},{"q":"按原文，RAG 相比微调的主要优势不包括？","o":["完全不需要知识库","信息更新鲜","减少编造","更经济"],"a":0,"e":"原文 RAG 三优势：更新鲜、可验证减少编造、比微调经济；它恰恰需要知识库。","s":"15-rag-and-vector-databases"}]}};
+var QUIZ_BANK={"board1":{"chapters":[0,1,2,3,4],"items":[{"q":"微软这门生成式 AI 入门课贯穿全课的场景是什么？","o":["造一台机器人","一家虚构的教育初创企业","一个游戏工作室","一家医院"],"a":1,"e":"✓ 课程用一家虚构的教育初创企业贯穿全课，用真实问题带出每项技术。","s":"01-introduction-to-genai"},{"q":"根据课程，下面关于大语言模型的说法正确的是？","o":["输出完全确定，每次都一样","不需要提示就能主动工作","会虚构错误内容且表现得很自信","它理解文字的真实含义"],"a":2,"e":"✓ 课程强调它会虚构错误引用却\"自信地\"呈现，且结果不确定，需要人工把关。","s":"01-introduction-to-genai"},{"q":"按课程的提升效果四级阶梯，最应该先尝试的是哪一步？","o":["提示工程（零/单/少样本）","从头训练模型","直接买最贵模型","放弃使用 AI"],"a":0,"e":"✓ 课程建议从便宜的提示工程开始，再逐级考虑 RAG、微调、从头训练。","s":"02-exploring-and-comparing-different-llms"},{"q":"按课程，面对模型给出的一个自信而详尽的「事实」，应该怎么办？","o":["直接采信","因为它详尽就当真","停用所有 AI","放到四层设防和缓解循环里核实"],"a":3,"e":"✓ 课程强调 AI 会有幻觉，要靠模型、过滤、提示、界面多层设防并持续评估。","s":"03-using-generative-ai-responsibly"},{"q":"课程提到的「给模型留退路」是什么意思？","o":["让它永远不回答问题","允许它在不确定时说明不知道","把提示写得很长","只用一个词提问"],"a":1,"e":"✓ 好的提示应给模型表达「不确定」的空间，减少硬编造。","s":"04-prompt-engineering-fundamentals"},{"q":"按课程，生成式 AI 最突出的特点是什么？","o":["用自然语言提示就能生成内容，实现普及化","只能做分类判断","必须会写 SQL","只能处理数字"],"a":0,"e":"课程里讲：任何人只需一个文本提示、一句自然语言的句子，就能使用它，不必学习 Java 或 SQL。","s":"01-introduction-to-genai"},{"q":"课程梳理的 AI 发展脉络，正确顺序是？","o":["LLM→Transformer→机器学习","Transformer→机器学习→LLM","神经网络→LLM→机器学习","机器学习→神经网络→Transformer→LLM"],"a":3,"e":"课程脉络：60年代对话机器人→90年代机器学习→神经网络/RNN→Transformer→当今 LLM。","s":"01-introduction-to-genai"},{"q":"课程里 GPT 的「T」指什么？","o":["Turbo（加速）","Transformer（转换器架构）","Text（文本）","Tool（工具）"],"a":1,"e":"GPT 即 Generative Pre-trained Transformer，T 指 Transformer。","s":"01-introduction-to-genai"},{"q":"按课程，提升模型效果的四种办法由易到难排序正确的是？","o":["提示工程→RAG→微调→从头训练","从头训练→微调→RAG→提示工程","微调→提示工程→从头训练→RAG","RAG→从头训练→提示工程→微调"],"a":0,"e":"课程四级阶梯：结合上下文的提示工程→RAG→微调→从头训练。","s":"02-exploring-and-comparing-different-llms"},{"q":"课程用「内容创作者」和「审核者」比喻哪两类模型架构？","o":["仅解码器和仅编码器","开源和专有","大模型和小模型","CNN 和 RNN"],"a":3,"e":"课程里讲：仅解码器（GPT/Llama）像内容创作者，仅编码器（BERT）像审核者。","s":"02-exploring-and-comparing-different-llms"},{"q":"微软负责任 AI 的六项原则不包括下面哪项？","o":["公平性","速度最大化","透明性","问责制"],"a":1,"e":"课程六原则：公平、包容、可靠性与安全、隐私与安全、透明、问责；不含\"速度最大化\"。","s":"03-using-generative-ai-responsibly"},{"q":"课程建议用哪个词替代「幻觉」，更符合负责任 AI 的语境？","o":["Magic（魔法）","Creativity（创造）","Fabrication（虚构）","Error（错误）"],"a":2,"e":"课程建议用 fabrication（虚构）代替 hallucination，更符合负责任 AI。","s":"04-prompt-engineering-fundamentals"},{"q":"少样本（few-shot）提示指的是什么？","o":["完全不给示例","只给一个问题","把提示写成论文","在提示里给几个示例让模型照着学"],"a":3,"e":"课程里讲：few-shot 是在提示中提供若干输入→输出示例。","s":"04-prompt-engineering-fundamentals"},{"q":"课程的苹果题（5−3−2+1）主要想说明哪种技巧？","o":["数据投毒","思维链 Chain of Thought","模型微调","向量数据库"],"a":1,"e":"课程里讲：直接问错答 5，展示计算步骤后答对 1，说明思维链的作用。","s":"05-advanced-prompts"},{"q":"按课程， temperature 的默认取值大约是多少？","o":["0","1","0.7","10"],"a":2,"e":"课程里讲：温度介于 0–1，0 最确定、1 最多样，默认 0.7。","s":"05-advanced-prompts"},{"q":"课程的「自我精炼 self-refine」是哪三步？","o":["回答→评议→改进","提问→搜索→回答","分词→编码→解码","切块→嵌入→入库"],"a":0,"e":"课程里讲：自我精炼是先给初始回答，再评议，然后要求改进。","s":"05-advanced-prompts"},{"q":"按课程，2026 年的重要变化中，哪类模型不支持 temperature 参数？","o":["所有模型","GPT-5 / o 系列等推理模型","开源模型","图像模型"],"a":1,"e":"课程里讲：GPT-5 系列/o 系列等推理模型不支持 temperature/top_p。","s":"06-text-generation-apps"}]},"board2":{"chapters":[5,6,7,8,9],"items":[{"q":"课程的苹果题（5−3−2+1）说明思维链的什么作用？","o":["让回答更长","改变模型参数","展示推理步骤能显著提升正确率","让模型变快"],"a":2,"e":"✓ 直接问会算错，展示计算过程后答对，说明分步推理能提高准确率。","s":"05-advanced-prompts"},{"q":"课程的食谱生成器里，「多提示词链」指的是什么？","o":["把上一步输出当作下一步的输入","同时调用很多模型","把提示写得特别长","一次生成很多张图"],"a":0,"e":"✓ 多提示词链就是把第一个提示的结果传给第二个，完成连续任务。","s":"06-text-generation-apps"},{"q":"按课程，让聊天应用更懂某个专业领域，可以采用什么办法？","o":["只把字调大","换个好看的界面","减少用户数量","DSL 领域模型或微调"],"a":3,"e":"✓ 课程给出 DSL 和微调两种定制手段，医疗案例就用专门数据微调。","s":"07-building-chat-applications"},{"q":"OpenAI 嵌入 API 对一句话返回的向量大约有多少个数字（按课程）？","o":["10 个","1536 个","3 个","100 万个"],"a":1,"e":"✓ 课程明确写对一个句子返回 1536 个数字组成的向量。","s":"08-building-search-applications"},{"q":"按课程，新的 gpt-image 模型返回图像的方式有什么要注意？","o":["直接给一个图片网址","必须自己训练模型","返回 base64，需要自己解码保存","只能生成黑白图"],"a":2,"e":"✓ 课程特别提醒 gpt-image 返回 b64_json 而非 URL，要解码成字节保存。","s":"09-building-image-applications"},{"q":"课程说的「多提示词链」是什么？","o":["同时运行很多模型","把提示写很长","把上一步输出作为下一步输入","生成很多图片"],"a":2,"e":"课程里讲：把第一个提示的结果作为上下文传给第二个提示。","s":"06-text-generation-apps"},{"q":"按课程，微软的系统消息框架包含哪四方面？","o":["对象与局限、输出格式、示例、行为护栏","价格、速度、颜色、字体","输入、输出、错误、日志","文本、图像、音频、视频"],"a":0,"e":"课程系统消息框架四方面：定义对象与能力局限、输出格式、示例、行为护栏。","s":"07-building-chat-applications"},{"q":"语义搜索与关键字搜索的核心区别是？","o":["语义搜索更快","关键字搜索更高级","两者完全一样","语义搜索按意思/意图，关键字搜索按字面"],"a":3,"e":"课程里讲：语义搜索用含义和意图返回结果，关键字搜索按字面匹配。","s":"08-building-search-applications"},{"q":"按课程，OpenAI Embedding API 对一句话返回的向量约含多少个数字？","o":["10","1536","100","100000"],"a":1,"e":"课程里讲：对一句话返回由 1536 个数字组成的向量。","s":"08-building-search-applications"},{"q":"课程里构建嵌入索引时，字幕被切成多长的片段？","o":["3 分钟","30 秒","1 小时","10 页"],"a":0,"e":"课程里讲：把内容切成 3 分钟片段，与下一段重叠约 20 个单词。","s":"08-building-search-applications"},{"q":"按课程，gpt-image 模型返回图像的方式是什么？","o":["直接返回图片网址","返回文件路径","返回图片编号","返回 base64（b64_json）需自己解码"],"a":3,"e":"课程特别提醒：gpt-image 返回 b64_json 而非 URL，需解码成字节保存。","s":"09-building-image-applications"},{"q":"按课程，下面哪个已是遗留模型、不再对新部署开放？","o":["gpt-image-2","DALL·E 3","gpt-image-1-mini","Stable Diffusion"],"a":1,"e":"课程里讲：DALL·E 2/3 已是遗留，DALL·E 3 不再对新部署开放。","s":"09-building-image-applications"},{"q":"元提示（meta_prompt）的作用是什么？","o":["让模型更快","替代所有提示","前置到提示里给输出设边界","压缩图片"],"a":2,"e":"课程里讲：元提示前置到用户提示中设定边界，如禁止暴力血腥内容。","s":"09-building-image-applications"},{"q":"Copilot Studio 用来做什么？","o":["构建 AI 代理","做表格","画图","写计算机系统"],"a":0,"e":"课程里讲：Microsoft Copilot Studio 用来构建 AI 代理，支持连接器和 MCP。","s":"10-building-low-code-ai-applications"},{"q":"按课程，函数调用中 LLM 的真实角色是？","o":["自己运行函数","直接查询数据库","控制服务器","按结构生成响应，执行由应用完成"],"a":3,"e":"课程明确：LLM 并不运行函数，只生成结构化响应，执行由应用决定。","s":"11-integrating-with-function-calling"},{"q":"课程的课程推荐机器人示例里，用户说要学 Azure，模型填出的 product 是什么？","o":["student","beginner","Azure","course"],"a":2,"e":"课程示例：模型自动填出 role=student, product=Azure, level=beginner。","s":"11-integrating-with-function-calling"},{"q":"函数调用的两大核心价值是？","o":["一致的响应格式和访问外部数据","更快和更便宜","画图和写诗","加密和压缩"],"a":0,"e":"课程里讲：函数调用价值在于一致响应格式（便于系统集成）和外部数据。","s":"11-integrating-with-function-calling"}]},"board3":{"chapters":[10,11,12,13],"items":[{"q":"按课程，RAG 比微调更受推荐的理由不包括下面哪一项？","o":["完全不需要任何文档","信息更新鲜","减少编造、有据可查","比微调省钱"],"a":0,"e":"✓ RAG 恰恰需要你提供文档作为知识库，\"完全不需要文档\"不在课程理由里。","s":"15-rag-and-vector-databases"},{"q":"按课程，关于函数调用哪个说法是正确的？","o":["模型自己会运行函数","函数调用只能用来算数","函数调用会取消模型的所有限制","模型只负责按格式填表，真正执行靠程序"],"a":3,"e":"✓ 课程明确：LLM 并不运行函数，只生成结构化响应，执行由应用完成。","s":"11-integrating-with-function-calling"},{"q":"按课程，Power Platform 里用来构建 AI 代理的产品是？","o":["Power BI","Copilot Studio","Power Pages","OneNote"],"a":1,"e":"✓ 课程明确 Microsoft Copilot Studio 用来构建 AI 代理，支持连接器和 MCP。","s":"10-building-low-code-ai-applications"},{"q":"按课程，智能体的经典定义是什么？","o":["只是更快的搜索引擎","一个更大的数据库","LLM + 状态 + 工具","一段写死的程序"],"a":2,"e":"✓ 课程明确定义：智能体 = LLM + 状态 state + 工具 tools。","s":"17-ai-agents"},{"q":"按课程，AI 系统最显著的安全威胁是？","o":["屏幕太亮","数据投毒","字体太小","网络太慢"],"a":1,"e":"课程里讲：数据投毒（data poisoning）是最显著的威胁。","s":"13-securing-ai-applications"},{"q":"OWASP LLM 十大漏洞里，课程提到的不包括？","o":["提示注入","供应链漏洞","硬盘容量不足","过度依赖"],"a":2,"e":"课程提到提示注入、供应链漏洞、过度依赖等；\"硬盘容量\"不在其中。","s":"13-securing-ai-applications"},{"q":"LLMOps 的五大指标是？","o":["颜色、字体、大小、位置、价格","速度、内存、CPU、GPU、磁盘","文本、图像、音频、视频、代码","质量、危害、依据充分性、成本、延迟"],"a":3,"e":"课程五指标：质量 quality、危害 harm、依据充分性 groundedness、成本 cost、延迟 latency。","s":"14-the-generative-ai-application-lifecycle"},{"q":"课程里「黄金测试集」指的是什么？","o":["一组金色的图片","少量代表性提示+预期行为，用来反复评估","模型的黄金权重","最贵的服务器"],"a":1,"e":"课程里讲：黄金测试集是少量代表性提示加预期行为，按指标记录通过/失败并重复运行。","s":"14-the-generative-ai-application-lifecycle"},{"q":"按课程，Contoso 案例里那个更快更省的候选版为什么被否定？","o":["因为它更慢","因为界面难看","因为它失去了来源依据（groundedness）","因为用了开源模型"],"a":2,"e":"课程里讲：候选版更快更省钱却失去来源依据，结论是保留基线——快和便宜不能牺牲有据。","s":"14-the-generative-ai-application-lifecycle"},{"q":"按课程，RAG 相比微调的主要优势不包括？","o":["完全不需要知识库","信息更新鲜","减少编造","更经济"],"a":0,"e":"课程 RAG 三优势：更新鲜、可验证减少编造、比微调经济；它恰恰需要知识库。","s":"15-rag-and-vector-databases"},{"q":"按课程，真正符合 OSI 开源定义的模型例子是？","o":["所有的大模型","DALL·E","OLMo（AllenAI）","GPT-4"],"a":2,"e":"课程里讲：真正开源的少数例子之一是 AllenAI 的 OLMo（OLMo-7B）。","s":"16-open-source-models"},{"q":"课程给智能体的经典定义是？","o":["LLM + 状态 + 工具","更快的搜索引擎","更大的数据库","写死的程序"],"a":0,"e":"课程明确：智能体 = LLM + 状态 state + 工具 tools。","s":"17-ai-agents"},{"q":"按课程，什么时候才适合用智能体？","o":["所有任务都用","只是查固定文档时","步骤完全固定时","下一步取决于过程中发现的信息时"],"a":3,"e":"课程里讲：当下一步取决于过程中发现的信息时才用；固定步骤用普通代码、只查文档用检索+单次调用。","s":"17-ai-agents"},{"q":"课程提到的智能体安全措施不包括？","o":["Entra ID 身份验证","关闭所有工具不管安全","最小权限","人在环路审批"],"a":1,"e":"课程强调 Entra ID、最小权限、human-in-the-loop 审批，防止提示注入。","s":"17-ai-agents"},{"q":"按课程，微调的三种技术是？","o":["SFT、DPO、RFT","CNN、RNN、Transformer","RDD、SQL、NoSQL","GET、POST、PUT"],"a":0,"e":"课程三技术：监督微调 SFT、直接偏好优化 DPO、强化微调 RFT。","s":"18-fine-tuning"},{"q":"课程建议微调前先做什么？","o":["直接大规模微调","购买更多显卡","放弃微调","先用提示工程/RAG 建基线"],"a":3,"e":"课程里讲：先用提示工程和 RAG 建立基线，利大于弊才做微调。","s":"18-fine-tuning"}]},"board4":{"chapters":[],"items":[{"q":"按课程，生成式 AI 最突出的特点是什么？","o":["用自然语言提示就能生成内容，实现普及化","只能做分类判断","必须会写 SQL","只能处理数字"],"a":0,"e":"课程里讲：任何人只需一个文本提示、一句自然语言的句子，就能使用它，不必学习 Java 或 SQL。","s":"01-introduction-to-genai"},{"q":"课程梳理的 AI 发展脉络，正确顺序是？","o":["LLM→Transformer→机器学习","Transformer→机器学习→LLM","神经网络→LLM→机器学习","机器学习→神经网络→Transformer→LLM"],"a":3,"e":"课程脉络：60年代对话机器人→90年代机器学习→神经网络/RNN→Transformer→当今 LLM。","s":"01-introduction-to-genai"},{"q":"课程里 GPT 的「T」指什么？","o":["Turbo（加速）","Transformer（转换器架构）","Text（文本）","Tool（工具）"],"a":1,"e":"GPT 即 Generative Pre-trained Transformer，T 指 Transformer。","s":"01-introduction-to-genai"},{"q":"按课程，提升模型效果的四种办法由易到难排序正确的是？","o":["提示工程→RAG→微调→从头训练","从头训练→微调→RAG→提示工程","微调→提示工程→从头训练→RAG","RAG→从头训练→提示工程→微调"],"a":0,"e":"课程四级阶梯：结合上下文的提示工程→RAG→微调→从头训练。","s":"02-exploring-and-comparing-different-llms"},{"q":"课程用「内容创作者」和「审核者」比喻哪两类模型架构？","o":["仅解码器和仅编码器","开源和专有","大模型和小模型","CNN 和 RNN"],"a":3,"e":"课程里讲：仅解码器（GPT/Llama）像内容创作者，仅编码器（BERT）像审核者。","s":"02-exploring-and-comparing-different-llms"},{"q":"课程说的「多提示词链」是什么？","o":["同时运行很多模型","把提示写很长","把上一步输出作为下一步输入","生成很多图片"],"a":2,"e":"课程里讲：把第一个提示的结果作为上下文传给第二个提示。","s":"06-text-generation-apps"},{"q":"按课程，微软的系统消息框架包含哪四方面？","o":["对象与局限、输出格式、示例、行为护栏","价格、速度、颜色、字体","输入、输出、错误、日志","文本、图像、音频、视频"],"a":0,"e":"课程系统消息框架四方面：定义对象与能力局限、输出格式、示例、行为护栏。","s":"07-building-chat-applications"},{"q":"语义搜索与关键字搜索的核心区别是？","o":["语义搜索更快","关键字搜索更高级","两者完全一样","语义搜索按意思/意图，关键字搜索按字面"],"a":3,"e":"课程里讲：语义搜索用含义和意图返回结果，关键字搜索按字面匹配。","s":"08-building-search-applications"},{"q":"按课程，OpenAI Embedding API 对一句话返回的向量约含多少个数字？","o":["10","1536","100","100000"],"a":1,"e":"课程里讲：对一句话返回由 1536 个数字组成的向量。","s":"08-building-search-applications"},{"q":"课程里构建嵌入索引时，字幕被切成多长的片段？","o":["3 分钟","30 秒","1 小时","10 页"],"a":0,"e":"课程里讲：把内容切成 3 分钟片段，与下一段重叠约 20 个单词。","s":"08-building-search-applications"},{"q":"按课程，gpt-image 模型返回图像的方式是什么？","o":["直接返回图片网址","返回文件路径","返回图片编号","返回 base64（b64_json）需自己解码"],"a":3,"e":"课程特别提醒：gpt-image 返回 b64_json 而非 URL，需解码成字节保存。","s":"09-building-image-applications"},{"q":"按课程，AI 系统最显著的安全威胁是？","o":["屏幕太亮","数据投毒","字体太小","网络太慢"],"a":1,"e":"课程里讲：数据投毒（data poisoning）是最显著的威胁。","s":"13-securing-ai-applications"},{"q":"OWASP LLM 十大漏洞里，课程提到的不包括？","o":["提示注入","供应链漏洞","硬盘容量不足","过度依赖"],"a":2,"e":"课程提到提示注入、供应链漏洞、过度依赖等；\"硬盘容量\"不在其中。","s":"13-securing-ai-applications"},{"q":"LLMOps 的五大指标是？","o":["颜色、字体、大小、位置、价格","速度、内存、CPU、GPU、磁盘","文本、图像、音频、视频、代码","质量、危害、依据充分性、成本、延迟"],"a":3,"e":"课程五指标：质量 quality、危害 harm、依据充分性 groundedness、成本 cost、延迟 latency。","s":"14-the-generative-ai-application-lifecycle"},{"q":"课程里「黄金测试集」指的是什么？","o":["一组金色的图片","少量代表性提示+预期行为，用来反复评估","模型的黄金权重","最贵的服务器"],"a":1,"e":"课程里讲：黄金测试集是少量代表性提示加预期行为，按指标记录通过/失败并重复运行。","s":"14-the-generative-ai-application-lifecycle"},{"q":"按课程，Contoso 案例里那个更快更省的候选版为什么被否定？","o":["因为它更慢","因为界面难看","因为它失去了来源依据（groundedness）","因为用了开源模型"],"a":2,"e":"课程里讲：候选版更快更省钱却失去来源依据，结论是保留基线——快和便宜不能牺牲有据。","s":"14-the-generative-ai-application-lifecycle"},{"q":"按课程，RAG 相比微调的主要优势不包括？","o":["完全不需要知识库","信息更新鲜","减少编造","更经济"],"a":0,"e":"课程 RAG 三优势：更新鲜、可验证减少编造、比微调经济；它恰恰需要知识库。","s":"15-rag-and-vector-databases"}]}};
 
 /* ===== 章节测 / 全书测引擎 ===== */
 (function(){
@@ -1499,7 +1499,7 @@ var QUIZ_BANK={"board1":{"chapters":[0,1,2,3,4],"items":[{"q":"微软这门生�
     var msg;
     if(pct===100)msg='🏆 满分！你已经摸到生成式 AI 的门了 🎓';
     else if(pct>=80)msg='🎉 优秀！这个板块你已经吃透了。';
-    else if(pct>=60)msg='👍 及格！错题解析回原文看看。';
+    else if(pct>=60)msg='👍 及格！错题解析回课程看看。';
     else msg='🌱 别急，回对应课程再读一遍，测试随时再来。';
     $('#examResult').innerHTML='<div class="final-line">'+right+' / '+total+'（'+pct+' 分）</div><div style="text-align:center;font-size:.86rem">'+msg+'</div>';
     if(window.__buzz)window.__buzz(right/total>=0.8?'light':'medium');
@@ -1507,7 +1507,7 @@ var QUIZ_BANK={"board1":{"chapters":[0,1,2,3,4],"items":[{"q":"微软这门生�
       if(window.__showCertActions)window.__showCertActions(right,total);
     }
     var note=$('#examResult');
-    if(note)note.innerHTML+='<p style="text-align:center;font-size:.7rem;color:var(--faint);margin-top:10px">每题都标注了原文出处，可回对应课程复查。</p>'
+    if(note)note.innerHTML+='<p style="text-align:center;font-size:.7rem;color:var(--faint);margin-top:10px">每题都标注了课程出处，可回对应课程复查。</p>'
   }
   document.addEventListener('click',function(e){
     var b=e.target.closest?e.target.closest('[data-examstart]'):null;
