@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """把微软《Generative AI for Beginners》组装成单文件中文图解 HTML。
-   复用既有教程的交互骨架，内容严格基于官方中文原文，配色与品牌符号切换为微软 GenAI 版本。"""
+   复用既有教程的交互骨架，内容严格基于官方中文课程内容，配色与品牌符号切换为微软 GenAI 版本。"""
 import io, os, re, json, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -51,7 +51,7 @@ ld = {
                 '函数调用', 'RAG检索增强', '负责任AI', 'AI智能体'],
     'license': 'https://creativecommons.org/licenses/by/4.0/', 'isAccessibleForFree': True,
     'author': [
-        {'@type': 'Organization', 'name': 'Microsoft（原文《Generative AI for Beginners》）'},
+        {'@type': 'Organization', 'name': 'Microsoft（课程原名《Generative AI for Beginners》）'},
         {'@type': 'Person', 'name': '老王AI瞎bb（中文图解版）', 'url': 'https://github.com/laowang-ai-xbb'}
     ],
     'citation': SRC_URL, 'hasPart': chapters
@@ -86,8 +86,8 @@ s = s[:a] + nav + s[b:]
 # ---------- 4. hero 区 ----------
 s = re.sub(r'<b>\d+</b><span>节课程</span>', '<b>14</b><span>节课程</span>', s, count=1)
 s = re.sub(r'<b>\d+</b><span>张原创图解</span>', '<b>14</b><span>张原创图解</span>', s, count=1)
-s = re.sub(r'<b>\d+</b><span>张术语卡</span>', '<b>54</b><span>张术语卡</span>', s, count=1)
-s = re.sub(r'<p class="lead">把微软《Generative AI for Beginners》官方 22 课按零基础学习逻辑重组为 14 课：从大模型原理、提示工程，到文本/图像/聊天/搜索应用、函数调用、RAG 与智能体，全程基于官方中文原文改编，不需要编程基础。</p>',
+s = re.sub(r'<b>\d+</b><span>张术语卡</span>', '<b>52</b><span>张术语卡</span>', s, count=1)
+s = re.sub(r'<p class="lead">把微软《Generative AI for Beginners》官方 22 课按零基础学习逻辑重组为 14 课：从大模型原理、提示工程，到文本/图像/聊天/搜索应用、函数调用、RAG 与智能体，全程基于官方中文课程内容改编，不需要编程基础。</p>',
            '<p class="lead">把 fast.ai 创始人 Jeremy Howard 的深度学习实战经验拆成一条零基础学习路线：'
            '五分钟造出第一个模型、看懂梯度下降、玩转迁移学习。全球 600 万+ 播放的免费课程，'
            '从「是什么」讲到「怎么用」，不需要编程基础。</p>',
@@ -132,7 +132,7 @@ GLOSS = [
  ('自我精炼','Self-refine','让模型先回答、再评议、再改进。'),
  ('涌现特性','Emergent','模型规模上来后才出现的能力。'),
  ('幻觉','Hallucination','生成看似真实实则虚假内容的现象。'),
- ('虚构','Fabrication','原文建议替代"幻觉"的说法，更符合负责任 AI。'),
+ ('虚构','Fabrication','课程建议替代"幻觉"的说法，更符合负责任 AI。'),
  ('负责任 AI','Responsible AI','公平、可靠、透明、可信的 AI 实践。'),
  ('内容安全','Content Safety','检测过滤有害内容的机制。'),
  ('基础模型','Foundation Model','海量数据训练、可作其他模型基础的大模型。'),
@@ -160,7 +160,7 @@ GLOSS = [
  ('LLMOps','LLMOps','大模型应用的持续运营与评估方法。'),
  ('依据充分性','Groundedness','回答是否有可靠依据支撑。'),
  ('黄金测试集','Golden Test Set','一组代表性提示及预期行为，用来反复评估。'),
- ('智能体','AI Agent','原文定义：LLM + 状态 + 工具。'),
+ ('智能体','AI Agent','课程定义：LLM + 状态 + 工具。'),
  ('人在环路','Human-in-the-loop','关键决策由人审批把关。'),
  ('微调','Fine-tuning','用额外数据重新训练模型本身。'),
  ('开源模型','Open Source Model','可公开检查权重与代码的模型。'),
@@ -274,7 +274,7 @@ brand_repl = {
  'class="wm" aria-hidden="true">Hamel · AI Evals FAQ': 'class="wm" aria-hidden="true">微软 · 生成式 AI 入门',
  '内容原作：fast.ai《Practical Deep Learning for Coders》': '内容原作：微软《Generative AI for Beginners》',
  '内容原作：Google Gemini 团队《Building Reliable AI Agents with Gemini Neon 4》。本页为中文零基础图解改写版，按学习逻辑重新编排、补充白话解释与原创示意图，非逐字翻译。':
-   '内容原作：微软《Generative AI for Beginners》（Microsoft Cloud Advocates）。本页基于官方中文原文改编，按零基础学习逻辑重组为 14 课，补充白话解释与原创示意图，非逐字翻译。',
+   '内容原作：微软《Generative AI for Beginners》（Microsoft Cloud Advocates）。本页基于官方中文课程内容改编，按零基础学习逻辑重组为 14 课，补充白话解释与原创示意图，非逐字翻译。',
  'https://github.com/laowang-ai-xbb/anthropic-fde-agent-field-guide': 'https://github.com/laowang-ai-xbb/ms-genai-illustrated-zh',
  'https://github.com/laowang-ai-xbb/effective-agents-illustrated': 'https://github.com/laowang-ai-xbb/ms-genai-illustrated-zh',
  'https://github.com/laowang-ai-xbb/evals-illustrated': 'https://github.com/laowang-ai-xbb/ms-genai-illustrated-zh',
@@ -305,7 +305,7 @@ s = re.sub(r'\s*<details><summary>原作参考资料（8 个视频来源）</sum
            '', s, count=1, flags=re.S)
 s = s.replace('内容原作：Google Gemini 团队《Building Reliable AI Agents with Gemini Neon 4》。本页为中文零基础图解改写版，按学习逻辑重新编排、补充白话解释与原创示意图，非逐字翻译。',
               '内容原作：fast.ai《Practical Deep Learning for Coders》（Jeremy Howard & Rachel Thomas）。本页为中文零基础图解改写版，按学习逻辑重新编排、补充白话解释与原创示意图，非逐字翻译。')
-# h1 innerHTML 彩蛋（注意：原文是普通双引号 class="grad"，旧正则多转义了一层导致从未命中）
+# h1 innerHTML 彩蛋（注意：这里原字符串是普通双引号 class="grad"，旧正则多转义了一层导致从未命中）
 s = re.sub(r"h1\.innerHTML='[^']*<br><span class=\"grad\">[^']*</span>';",
            "h1.innerHTML='fast.ai 创始人教你<br><span class=\"grad\">零基础深度学习</span>';", s, count=1)
 _google_copy = [
@@ -357,8 +357,7 @@ s = s.replace("ctx.fillText('Gemini 团队实战手册中文图解版 · 已在 
 s = s.replace('造 AI Agent', '学生成式 AI').replace('大厂怎么落地 AI', '生成式 AI 怎么落地')
 s = s.replace('做 AI Evals', '学生成式 AI')
 # 品牌标记 svg：换成一个「闪电学习」标记
-_FAST_MARK = ('<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false">'
-              '<path d="M12 2l2.2 6.3L21 11l-6.8 2.7L12 20l-2.2-6.3L3 11l6.8-2.7z" fill="currentColor"/></svg>')
+_FAST_MARK = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false"><rect x="2" y="2" width="9" height="9" rx="2" fill="currentColor"/><rect x="13" y="2" width="9" height="9" rx="2" fill="#6CB6F3"/><rect x="2" y="13" width="9" height="9" rx="2" fill="#7A5AF8"/><rect x="13" y="13" width="9" height="9" rx="2" fill="#0CA5A0"/></svg>'
 s = s.replace('<span class="dot">✦</span>', '<span class="dot">' + _FAST_MARK + '</span>')
 s = s.replace('<a href="#gloss"><span class="n">★</span>', '<a href="#gloss"><span class="n">Aa</span>')
 s = s.replace('<a href="#exams"><span class="n">✎</span>', '<a href="#exams"><span class="n">?</span>')
@@ -402,9 +401,13 @@ _THEME_COLORS = {
 }
 for _old_color, _new_color in _THEME_COLORS.items():
     s = s.replace(_old_color, _new_color)
-s = s.replace('47,111,237', '232,163,23')
-s = s.replace('47,111,237', '232,163,23')
-s = s.replace('47,111,237', '232,163,23')
+
+_FLUENT_OVERRIDE = {"#2F6FED": "#0F6CBD", "#1B4FBF": "#084A8C", "#7FA8F7": "#6CB6F3", "#0EA5A4": "#7A5AF8", "#0B7C7B": "#5638B0", "#E3FAF9": "#F1EDFF", "#0A5E5D": "#3D2785", "#22A06B": "#0CA5A0", "#0E7048": "#087A76", "#E8F8EF": "#E4F8F7", "#0B5C3A": "#075C59", "#7C5CD6": "#B14BC8", "#5638B0": "#5638B0", "#F1EDFF": "#F1EDFF", "#3D2785": "#3D2785", "#E5484D": "#D9466A", "#93222A": "#7E1743", "#FDECEC": "#FDECF2", "#F5B301": "#F2A93B", "#B07D00": "#B47400", "#FFF8E1": "#FFF6E4", "#123A94": "#073B73", "#E8F0FF": "#EAF3FC", "#0FB5A0": "#0CA5A0", "#ECFEFF": "#E4F8F7", "#0B4A6F": "#084A8C", "#039855": "#0CA5A0", "#155EEF": "#0F6CBD", "#0E7490": "#5638B0", "#84ADFF": "#6CB6F3", "#06B6D4": "#0CA5A0", "#D92D20": "#D9466A", "#EAF1FF": "#EAF3FC", "#174EA6": "#084A8C", "#4285F4": "#0F6CBD", "#9B72CB": "#7A5AF8", "#EA4335": "#D9466A", "#FBBC04": "#F2A93B", "#34A853": "#0CA5A0", "#1e8e3e": "#0CA5A0", "#81c995": "#0CA5A0", "#101828": "#0B1420", "#33415C": "#334155", "#475467": "#5B697F", "#56607F": "#607086", "#D6E0EE": "#D8E6F2", "#F7F9FC": "#F5F8FC", "#98A2B3": "#A9B7C9", "#FF2442": "#D9466A"}
+for _old_color, _new_color in _FLUENT_OVERRIDE.items():
+    s = s.replace(_old_color, _new_color)
+s = s.replace('47,111,237', '15,108,205')
+s = s.replace('47,111,237', '15,108,205')
+s = s.replace('47,111,237', '15,108,205')
 s = s.replace('rgba(240,238,230,.96)', 'rgba(247,249,252,.96)')
 s = s.replace('rgba(243,246,251,.96)', 'rgba(247,249,252,.96)')
 s = s.replace('rgba(31,30,27,.96)', 'rgba(11,18,32,.96)')
@@ -414,11 +417,11 @@ s = s.replace('质量实验室色系', '微软课堂色系')
 _FAST_CSS = '''
 /* ---------- 微软课堂：暖金点缀、深墨蓝墨迹、课堂笔记本质感 ---------- */
 body{
-  background-image:radial-gradient(rgba(47,111,237,.06) 1px,transparent 1px);
+  background-image:radial-gradient(rgba(15,108,205,.07) 1px,transparent 1px);
   background-size:26px 26px;
 }
 html[data-theme="dark"] body{
-  background-image:radial-gradient(rgba(127,168,247,.07) 1px,transparent 1px);
+  background-image:radial-gradient(rgba(108,182,243,.08) 1px,transparent 1px);
 }
 .brand .logo .dot{border-radius:9px;background:var(--gemini)}
 .hero .tag,.hero .meta span{border-radius:9px;letter-spacing:.02em}
@@ -427,7 +430,22 @@ html[data-theme="dark"] body{
 .hero-sign{border-radius:14px}
 html[data-theme="dark"] .cert-card h3{color:var(--ink)}
 '''
+_FLUENT_CSS = '''
+/* ---------- 微软 Fluent 视觉统一：磁贴标记、亚克力卡片、Segoe UI ---------- */
+body{font-family:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif!important}
+.brand .logo .dot{border-radius:9px!important}
+.hero,.readme .card,.oneline,.cert-card,.lesson{
+  border-radius:18px!important;
+  box-shadow:0 8px 28px rgba(15,108,205,.07)!important;
+}
+.hero .tag,.hero .meta span,.lesson-num{border-radius:999px!important}
+.lesson-num{background:var(--brandgrad)!important;color:#fff!important}
+.hero h1 .grad{background:var(--brandgrad)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.cert-card{background-image:linear-gradient(135deg,rgba(15,108,205,.06),rgba(122,90,248,.05))!important}
+html[data-theme="dark"] .lesson{background:rgba(13,32,58,.66)!important}
+'''
 _labs = s.rindex('</style>')
+s = s[:_labs] + '\n' + _FLUENT_CSS + '\n' + s[_labs:]
 s = s[:_labs] + '\n' + _FAST_CSS + '\n' + s[_labs:]
 
 # ---------- 8c. 移动端竖版图解 ----------
@@ -488,6 +506,8 @@ s = s.replace("h1.innerHTML='fast.ai 创始人教你<br><span class=\"grad\">零
 s = s.replace('--gemini', '--brandgrad')
 s = s.replace('基于Google 微软官方', '基于微软官方')
 s = s.replace('距离谷歌AI团队更近了', '距离生成式 AI 入门更近了')
+
+s = s.replace('原文', '课程')
 
 io.open(OUT, 'w', encoding='utf-8').write(s)
 print('OUT:', OUT)
