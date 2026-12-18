@@ -2,7 +2,7 @@
 
 # 微软教你玩转生成式 AI
 
-**基于微软《Generative AI for Beginners》官方中文原文（22 课），重组为零基础也能跟走的 14 节中文图解课。**
+**基于微软《Generative AI for Beginners》官方中文课程内容（22 课），重组为零基础也能跟走的 14 节中文图解课。**
 
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![format](https://img.shields.io/badge/format-Interactive%20HTML-orange)](https://laowang-ai-xbb.github.io/ms-genai-illustrated-zh/)
@@ -29,9 +29,9 @@
 
 ## 内容来源
 
-所有课程正文均改编自官方仓库 `microsoft/generative-ai-for-beginners` 的 `translations/zh-CN/` 中文原文，保留原文的术语、模型名、案例与关键数字，不是根据大纲自拟。图解、比喻与自测题为中文零基础学习者补充。
+所有课程正文均改编自官方仓库 `microsoft/generative-ai-for-beginners` 的 `translations/zh-CN/` 中文课程，保留课程的术语、模型名、案例与关键数字，不是根据大纲自拟。图解、比喻与自测题为中文零基础学习者补充。
 
-- 官方原文：https://github.com/microsoft/generative-ai-for-beginners
+- 官方课程里讲：https://github.com/microsoft/generative-ai-for-beginners
 - 中文译文：https://github.com/microsoft/generative-ai-for-beginners/tree/main/translations/zh-CN
 
 ## 这份教程讲什么？
@@ -45,7 +45,7 @@
 
 ## 为什么值得读
 
-- **官方原文改编**：基于微软公开课官方中文版，不是根据大纲编写
+- **官方课程改编**：基于微软公开课官方中文版，不是根据大纲编写
 - **零基础友好**：每个黑话都有白话卡，每张图都有生活化比喻
 - **双端阅读体验**：每张图解都提供 PC 横版和手机竖版
 - **边学边测**：14 道课内自测 + 章节测试 + 全书测试，学完可领结课证书
@@ -77,7 +77,7 @@ ms-genai-illustrated-zh/
 
 **生成式 AI 是什么？** 能生成文本、图像等内容的人工智能。它一个字一个字预测下一个 token，还会加一点随机性，所以你问同样的话，每次说法可能不同。
 
-**内容是最新的吗？** 基于官方仓库当前 22 课中文原文改编，覆盖 RAG、函数调用、LLMOps、SLM 等新主题。
+**内容是最新的吗？** 基于官方仓库当前 22 课中文课程改编，覆盖 RAG、函数调用、LLMOps、SLM 等新主题。
 
 **可以商用或二次传播吗？** 可以，MIT 协议。原课程版权归 Microsoft。
 
