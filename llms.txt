@@ -1,10 +1,10 @@
 # 微软教你玩转生成式 AI（Generative AI for Beginners 图解版）
 
-> 微软《Generative AI for Beginners》官方中文原文的零基础图解教程。22 课重组为 14 节课，52 张术语白话卡，67 道自测题，单文件 HTML，双端适配，离线可用。
+> 微软《Generative AI for Beginners》官方中文课程内容的零基础图解教程。22 课重组为 14 节课，52 张术语白话卡，67 道自测题，单文件 HTML，双端适配，离线可用。
 
 - **在线阅读**: https://laowang-ai-xbb.github.io/ms-genai-illustrated-zh/
 - **原作**: https://github.com/microsoft/generative-ai-for-beginners
-- **中文原文**: https://github.com/microsoft/generative-ai-for-beginners/tree/main/translations/zh-CN
+- **中文课程**: https://github.com/microsoft/generative-ai-for-beginners/tree/main/translations/zh-CN
 - **作者**: 老王AI瞎bb (https://github.com/laowang-ai-xbb)
 - **协议**: MIT（原课程版权归 Microsoft）
 - **语言**: 简体中文
