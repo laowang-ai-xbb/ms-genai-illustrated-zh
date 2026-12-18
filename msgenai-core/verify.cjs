@@ -28,8 +28,10 @@ t('无障碍课程地图', /data-a11y-map/.test(HTML));
 t('键盘跳转链接', /skip-link/.test(HTML));
 t('aria-live 播报区', /id="a11yLive"/.test(HTML));
 t('头像已内嵌 base64', /data:image\/png;base64,iVBOR/.test(HTML) && !/src="\.\/avatar\.png"/.test(HTML));
-t('科技蓝主题已注入', /#2F6FED/.test(HTML) && /#0EA5A4/.test(HTML));
-t('无旧品牌配色残留', !/#D97757|#E8A317|217,119,87|232,163,23/i.test(HTML));
+t('Fluent 蓝紫主题已注入', /#0F6CBD/.test(HTML) && /#7A5AF8/.test(HTML));
+t('无旧品牌配色残留', !/#D97757|#E8A317|#2F6FED|#0EA5A4|#6D5AE0|217,119,87|232,163,23/i.test(HTML));
+t('页面文案不出现“原文”', !HTML.includes('原文'));
+t('Fluent 磁贴品牌标记', HTML.includes('rx="2" fill="#6CB6F3"'));
 t('移动端双版本 CSS', /figure\.mobile-only\{display:none\}/.test(HTML) && /@media \(max-width:640px\)/.test(HTML));
 
 /* ---------- 品牌口径 ---------- */
@@ -45,10 +47,10 @@ t('无 8 个视频来源残留', !/youtu\.be/.test(HTML));
 t('无 ✦/★ 装饰', !HTML.includes('✦') && !HTML.includes('★'));
 t('证书使用微软 M 标记', !/cert-star[^>]*>A</.test(HTML) && !/cert-star[^>]*>E</.test(HTML) && !/cert-star[^>]*>F</.test(HTML) && /cert-star[^>]*>M</.test(HTML));
 t('新仓库名', HTML.includes('ms-genai-illustrated-zh'));
-t('水印统一微软品牌', /微软 · 生成式 AI/.test(HTML));
+t('水印统一微软品牌', /微软公开课 · 中文图解版/.test(HTML));
 
-/* ---------- 内容对齐微软官方中文原文 ---------- */
-console.log('\n[2] 内容对齐原文');
+/* ---------- 内容对齐微软官方课程 ---------- */
+console.log('\n[2] 内容对齐课程');
 const zhPoints = [
   ['生成式 AI', '生成式 AI'],
   ['大语言模型', '大语言模型'],
